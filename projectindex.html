@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puzzle Realm</title>
+<style>
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: url('https://www.depthcore.com/img/artwork/echoes/4942_pyramids.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    min-height: 100vh;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4);
+    z-index: -1;
+}
+
+/* Header */
+header {
+    position: relative;
+    text-align: center;
+    padding: 2rem 1rem;
+    background: rgba(0,0,0,0.25);
+    border-radius: 15px;
+    max-width: 90%;
+    margin: 2rem auto;
+    border: 2px solid rgba(0, 255, 255, 0.6);
+    box-shadow: 0 0 15px rgba(0,255,255,0.4), 0 0 25px rgba(255,0,255,0.3);
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px #00ffff, 0 0 25px #ff00ff, 0 0 35px #00ffff;
+}
+
+header p {
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    margin-top: 0.5rem;
+    text-shadow: 0 0 8px #00ffff, 0 0 12px #ff00ff;
+}
+
+/* About link in top-right */
+.header-links {
+    position: absolute;
+    top: 1rem;
+    right: 2rem;
+}
+
+.header-links a {
+    color: #00ffff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    text-shadow: 0 0 5px #00ffff;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+.header-links a:hover {
+    color: #ff00ff;
+    text-shadow: 0 0 8px #ff00ff, 0 0 10px #00ffff;
+}
+
+/* Puzzle Cards */
+.puzzle-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin: 3rem 1rem;
+}
+
+.card {
+    background: rgba(30, 30, 40, 0.5);
+    border-radius: 30px; /* more rounded */
+    padding: 2.5rem 2rem;
+    width: 240px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,255,255,0.3);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.4s, background 0.3s;
+    border: 2px solid rgba(0,255,255,0.4);
+    backdrop-filter: blur(10px);
+    text-decoration: none;
+    color: inherit;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.07);
+    box-shadow: 0 0 40px rgba(0,255,255,0.7), 0 0 18px rgba(255,0,255,0.4);
+    background: rgba(50, 30, 60, 0.6);
+}
+
+.card h2 {
+    margin-bottom: 0.7rem;
+    font-size: 1.6rem;
+    color: #00ffff;
+    text-shadow: 0 0 5px #00ffff;
+}
+
+.card p {
+    font-size: 1.05rem;
+    color: #ccf;
+    text-shadow: 0 0 3px #00ffff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: rgba(0,0,0,0.2);
+    border-radius: 15px;
+    max-width: 90%;
+    margin: 4rem auto 2rem auto;
+    font-size: 1rem;
+    border: 2px solid rgba(0, 255, 255, 0.6);
+    box-shadow: 0 0 15px rgba(0,255,255,0.4), 0 0 25px rgba(255,0,255,0.3);
+}
+</style>
+</head>
+<body>
+<header>
+    <h1>Puzzle Realm</h1>
+    <p>Challenge your mind and explore mysterious puzzles!</p>
+    <div class="header-links">
+        <a href="projectabout.html">About</a>
+    </div>
+</header>
+
+<main>
+    <section class="puzzle-cards">
+        <a href="projectriddles.html" class="card">
+            <h2>Riddle</h2>
+            <p>Test your logic and reasoning skills</p>
+        </a>
+        <a href="projectmathriddles.html" class="card">
+            <h2>Math Puzzle</h2>
+            <p>Put your numbers to work</p>
+        </a>
+        <a href="projectwordpuzzles.html" class="card">
+            <h2>Word Puzzle</h2>
+            <p>Play with words and letters</p>
+        </a>
+        <a href="projectlogicpuzzles.html" class="card">
+            <h2>Logic Puzzle</h2>
+            <p>Challenge your reasoning and patterns</p>
+        </a>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Puzzle Realm Project</p>
+</footer>
+</body>
+</html>

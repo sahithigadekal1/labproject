@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puzzle Realm - Riddles</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url('https://www.depthcore.com/img/artwork/echoes/4942_pyramids.jpg') 
+               no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+body::before {
+    content: '';
+    position: fixed;
+    top:0; left:0;
+    width: 100%; height:100%;
+    background: rgba(0,0,0,0.45);
+    z-index: -1;
+}
+.container {
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background: rgba(20,20,30,0.55);
+    border-radius: 25px;
+    border: 2px solid rgba(0,255,255,0.4);
+    backdrop-filter: blur(5px);
+    box-shadow: 
+        0 0 25px rgba(0,255,255,0.6),
+        0 0 35px rgba(255,0,255,0.4);
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+    color: #00ffff;
+    text-shadow: 
+        0 0 12px #00ffff,
+        0 0 20px #ff00ff,
+        0 0 40px #00ffff;
+    margin-bottom: 2.5rem;
+}
+
+.riddle-box {
+    background: rgba(10,10,20,0.65);
+    margin-bottom: 1.7rem;
+    padding: 1.3rem;
+    border-radius: 18px;
+    border: 1px solid rgba(0,255,255,0.35);
+    box-shadow:
+        0 0 18px rgba(0,255,255,0.4),
+        0 0 30px rgba(255,0,255,0.3);
+}
+
+.riddle-box p {
+    font-size: 1.2rem;
+    text-shadow: 0 0 8px #00ffff;
+}
+
+input[type="text"] {
+    width: 250px;
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: 2px solid #00ffff;
+    background: rgba(0,0,0,0.25);
+    color: #fff;
+    outline: none;
+    margin-right: 0.5rem;
+}
+
+button {
+    padding: 0.5rem 1.2rem;
+    background: #00ffff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #000;
+    font-weight: bold;
+    box-shadow: 0 0 10px #00ffff;
+}
+button:hover {
+    background: #ff00ff;
+    color: white;
+    box-shadow: 0 0 15px #ff00ff;
+}
+
+
+.feedback {
+    display: block;
+    margin-top: 0.6rem;
+    font-size: 1.1rem;
+}
+
+.completion-message {
+    display: none;
+    margin-top: 2rem;
+    font-size: 1.8rem;
+    text-align: center;
+    color: #00ff00;
+    text-shadow:
+        0 0 15px #00ffff,
+        0 0 25px #ff00ff;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 1.2rem;
+    color: #00ffff;
+    text-decoration: none;
+    text-shadow: 0 0 10px #00ffff;
+    transition: transform 0.2s, text-shadow 0.3s, color 0.3s;
+}
+
+.back-link:hover {
+    color: #ff00ff;
+    text-shadow: 
+        0 0 10px #ff00ff,
+        0 0 20px #00ffff,
+        0 0 30px #ff00ff;
+    transform: scale(1.1);
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Riddles</h1>
+
+    <!-- 1 -->
+    <div class="riddle-box">
+        <p>1. I speak without a mouth and hear without ears. I have nobody, but I come alive with the wind.</p>
+        <input type="text" id="r1">
+        <button onclick="checkRiddle(1)">Check</button>
+        <span class="feedback" id="f1"></span>
+    </div>
+
+    <!-- 2 -->
+    <div class="riddle-box">
+        <p>2. I am a three-digit number. My tens digit is five more than my ones digit, and my hundreds digit is eight less than my tens digit.</p>
+        <input type="text" id="r2">
+        <button onclick="checkRiddle(2)">Check</button>
+        <span class="feedback" id="f2"></span>
+    </div>
+
+    <!-- 3 -->
+    <div class="riddle-box">
+        <p>3. What word begins and ends with an E but only has one letter?</p>
+        <input type="text" id="r3">
+        <button onclick="checkRiddle(3)">Check</button>
+        <span class="feedback" id="f3"></span>
+    </div>
+
+    <!-- 4 -->
+    <div class="riddle-box">
+        <p>4. If you have me, you want to share me. If you share me, you haven’t got me.</p>
+        <input type="text" id="r4">
+        <button onclick="checkRiddle(4)">Check</button>
+        <span class="feedback" id="f4"></span>
+    </div>
+
+    <!-- 5 -->
+    <div class="riddle-box">
+        <p>5. What has keys but cannot open locks?</p>
+        <input type="text" id="r5">
+        <button onclick="checkRiddle(5)">Check</button>
+        <span class="feedback" id="f5"></span>
+    </div>
+
+    <!-- 6 -->
+    <div class="riddle-box">
+        <p>6. The more you take, the more you leave behind.</p>
+        <input type="text" id="r6">
+        <button onclick="checkRiddle(6)">Check</button>
+        <span class="feedback" id="f6"></span>
+    </div>
+
+    <!-- 7 -->
+    <div class="riddle-box">
+        <p>7. I am tall when I’m young and short when I’m old.</p>
+        <input type="text" id="r7">
+        <button onclick="checkRiddle(7)">Check</button>
+        <span class="feedback" id="f7"></span>
+    </div>
+
+    <div class="completion-message" id="completion-message">
+        🎉 Congratulations! You solved all the riddles!
+    </div>
+
+    <a class="back-link" href="projectindex.html">← Back to Puzzle Realm</a>
+
+</div>
+
+<script>
+const answers = ['echo','194','envelope','secret','piano','footsteps','candle'];
+
+function checkRiddle(num) {
+    const input = document.getElementById('r' + num).value.trim().toLowerCase();
+    const feedback = document.getElementById('f' + num);
+
+    if (input === answers[num - 1]) {
+        feedback.textContent = "✅ Correct!";
+        feedback.style.color = "#00ff00";
+    } else {
+        feedback.textContent = "❌ Incorrect!";
+        feedback.style.color = "#ff4444";
+    }
+
+    // Check if all riddles are correct
+    let allCorrect = true;
+    for (let i = 1; i <= 7; i++) {
+        const val = document.getElementById('r' + i).value.trim().toLowerCase();
+        if (val !== answers[i - 1]) {
+            allCorrect = false;
+            break;
+        }
+    }
+
+    if (allCorrect) {
+        document.getElementById('completion-message').style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
